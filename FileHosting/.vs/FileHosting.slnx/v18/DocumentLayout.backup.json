@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\services\\interfaces\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\services\\implementations\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\services\\implementations\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\models\\enums\\filetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\models\\enums\\filetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\models\\entities\\fileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\models\\entities\\fileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FilesController.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Controllers\\FilesController.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Controllers\\FilesController.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Controllers\\FilesController.cs",
+              "RelativeToolTip": "FileHosting\\Controllers\\FilesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:11:46.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Program.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Program.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Program.cs",
+              "RelativeToolTip": "FileHosting\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:11:11.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileType.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Models\\Enums\\FileType.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Models\\Enums\\FileType.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Models\\Enums\\FileType.cs",
+              "RelativeToolTip": "FileHosting\\Models\\Enums\\FileType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:10:39.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FileEntity.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Models\\Entities\\FileEntity.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Models\\Entities\\FileEntity.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Models\\Entities\\FileEntity.cs",
+              "RelativeToolTip": "FileHosting\\Models\\Entities\\FileEntity.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:10:06.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Services\\Interfaces\\IFileService.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Services\\Interfaces\\IFileService.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Services\\Interfaces\\IFileService.cs",
+              "RelativeToolTip": "FileHosting\\Services\\Interfaces\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:09:55.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Services\\Implementations\\FileService.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Services\\Implementations\\FileService.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Services\\Implementations\\FileService.cs",
+              "RelativeToolTip": "FileHosting\\Services\\Implementations\\FileService.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAwwH0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T13:09:46.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FileHosting\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T08:18:06.263Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
