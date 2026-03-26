@@ -1,6 +1,9 @@
 using FileHosting.Data;
 using FileHosting.Services.Implementations;
 using FileHosting.Services.Interfaces;
+using FileHosting.Validators;
+using FluentValidation;
+using FluentValidation.AspNetCore;
 using Microsoft.AspNetCore.Http.Features;
 using Microsoft.EntityFrameworkCore;
 
@@ -9,6 +12,10 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+
+builder.Services.AddFluentValidationAutoValidation();
+builder.Services.AddFluentValidationClientsideAdapters();
+builder.Services.AddValidatorsFromAssemblyContaining<UploadRequestDtoValidator>();
 
 builder.Services.Configure<FormOptions>(options =>
 {

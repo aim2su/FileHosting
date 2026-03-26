@@ -1,5 +1,6 @@
 ﻿using FileHosting.Models.DTOs;
 using FileHosting.Services.Interfaces;
+using FluentValidation;
 using Microsoft.AspNetCore.Mvc;
 
 namespace FileHosting.Controllers;
@@ -10,11 +11,13 @@ public class FilesController : ControllerBase
 {
     private readonly IFileService _fileService;
     private readonly ILogger<FilesController> _logger;
+    private readonly IValidator<UploadRequestDto> _validator;
 
-    public FilesController(IFileService fileService, ILogger<FilesController> logger)
+    public FilesController(IFileService fileService, ILogger<FilesController> logger, IValidator<UploadRequestDto> validator)
     {
         _fileService = fileService;
         _logger = logger;
+        _validator = validator;
     }
 
     [HttpPost("upload")]
@@ -23,14 +26,22 @@ public class FilesController : ControllerBase
     {
         try
         {
-            if (req.File == null || req.File.Length == 0)
-                return BadRequest("No file uploaded!");
+            var validationResult = await _validator.ValidateAsync(req);
 
-            if (req.File.Length > 100 * 1024 * 1024)
-                return BadRequest("File size exeeds limit (100 MB)");
+            if (!validationResult.IsValid)
+                return BadRequest(validationResult.Errors.Select(e => e.ErrorMessage));
 
             var result = await _fileService.UploadFileAsync(req);
             return Ok(result);
+
+            //if (req.File == null || req.File.Length == 0)
+            //    return BadRequest("No file uploaded!");
+
+            //if (req.File.Length > 100 * 1024 * 1024)
+            //    return BadRequest("File size exeeds limit (100 MB)");
+
+            //var result = await _fileService.UploadFileAsync(req);
+            //return Ok(result);
         }
         catch (Exception ex)
         {

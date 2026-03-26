@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\filehosting\\validators\\uploadrequestdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\validators\\uploadrequestdtovalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\filehosting\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\filehosting\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\controllers\\filescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\filehosting\\models\\entities\\fileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\models\\entities\\fileentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|c:\\users\\valij\\1_academic_projects\\dotnet\\filehosting\\filehosting\\filehosting\\services\\implementations\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7CECDEC6-79F6-EF4D-7A3D-6969356D7330}|FileHosting\\FileHosting.csproj|solutionrelative:filehosting\\services\\implementations\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Services\\Implementations\\FileService.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Services\\Implementations\\FileService.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Services\\Implementations\\FileService.cs",
+              "RelativeToolTip": "FileHosting\\Services\\Implementations\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:19:50.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileEntity.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Models\\Entities\\FileEntity.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Models\\Entities\\FileEntity.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Models\\Entities\\FileEntity.cs",
+              "RelativeToolTip": "FileHosting\\Models\\Entities\\FileEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:12:23.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilesController.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Controllers\\FilesController.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Controllers\\FilesController.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Controllers\\FilesController.cs",
+              "RelativeToolTip": "FileHosting\\Controllers\\FilesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T21:01:04.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Program.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Program.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Program.cs",
+              "RelativeToolTip": "FileHosting\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:56:50.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UploadRequestDtoValidator.cs",
+              "DocumentMoniker": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Validators\\UploadRequestDtoValidator.cs",
+              "RelativeDocumentMoniker": "FileHosting\\Validators\\UploadRequestDtoValidator.cs",
+              "ToolTip": "C:\\Users\\valij\\1_Academic_Projects\\Dotnet\\FileHosting\\FileHosting\\FileHosting\\Validators\\UploadRequestDtoValidator.cs",
+              "RelativeToolTip": "FileHosting\\Validators\\UploadRequestDtoValidator.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T20:14:31.765Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

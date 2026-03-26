@@ -25,10 +25,6 @@ public class FileService : IFileService
         _logger = logger;
     }
 
-
-
-
-
     public async Task<FileResponseDto> UploadFileAsync(UploadRequestDto req)
     {
         var slug = GenerateSlug();
@@ -88,12 +84,6 @@ public class FileService : IFileService
         return (stream, entity, entity.ContentType);
     }
 
-
-
-
-
-
-
     public async Task<bool> DeleteFileAsync(string slug)
     {
         var entity = await _context.Files
@@ -113,7 +103,6 @@ public class FileService : IFileService
 
     }
 
-
     public async Task<FileResponseDto?> GetFileInfoAsync(string slug)
     {
         var entity = await _context.Files
@@ -125,8 +114,6 @@ public class FileService : IFileService
 
         return MapToResponseDto(entity);
     }
-
-
 
     private FileType GetFileType(IFormFile file) 
     {
